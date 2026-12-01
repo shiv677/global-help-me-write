@@ -1,0 +1,5 @@
+litellm
+PySide6-Essentials
+pyperclip
+python-dotenv
+pywin32
