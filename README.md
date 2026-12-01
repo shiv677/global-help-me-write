@@ -32,8 +32,8 @@ ollama pull qwen2.5-coder:14b
    - **Polish** — fixes grammar, clarity, and natural flow while preserving meaning and formatting
    - **Elaborate** — expands with helpful detail while keeping your structure
    - **Formalize** — rewrites in a clear, professional tone while keeping your structure
-4. Click **`Create`** (or press **`Ctrl + Enter`**).
-5. Review the result (click any tone pill to refine, or click **Retry** / **Undo**), then click **`Replace`** / **`Insert`** (or press **`Enter`** / **`Ctrl + Enter`**) to paste it straight back into your app.
+4. Press **`Enter`** (or click **`Create`**) to generate. Use **`Shift + Enter`** to add a new line inside the box.
+5. Review the result (click any tone pill to refine, or click **Retry** / **Undo**), then press **`Enter`** (or click **`Replace`** / **`Insert`**) to paste it straight back into your app.
    - Opening directly from the system tray icon copies the result (**`Copy`**) to your clipboard.
    - Press **`Esc`** or click **`×`** anytime to cancel without changing your app.
    - Your previous plain-text clipboard is preserved automatically.

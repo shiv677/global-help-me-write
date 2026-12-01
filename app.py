@@ -396,7 +396,10 @@ class PromptEdit(QPlainTextEdit):
         if key == Qt.Key_Escape:
             self.cancel_requested.emit()
             return
-        if key in (Qt.Key_Return, Qt.Key_Enter) and (event.modifiers() & Qt.ControlModifier):
+        if key in (Qt.Key_Return, Qt.Key_Enter):
+            if event.modifiers() & Qt.ShiftModifier:
+                super().keyPressEvent(event)
+                return
             self.submit_requested.emit()
             return
         super().keyPressEvent(event)
@@ -706,7 +709,7 @@ class HelpMeWritePopup(QWidget):
                 mode = f"Offline \u2022 {self.model_name}" if is_local else f"LiteLLM \u2022 {self.model_name}"
                 if zero_vram:
                     mode += " (0 VRAM)"
-                self.caption.setText(f"{mode}\n{self.hotkey_label} anywhere \u2022 Ctrl+Enter to create")
+                self.caption.setText(f"{mode}\n{self.hotkey_label} \u2022 Enter to create")
 
     def open_from_hotkey(self) -> None:
         fg = win32gui.GetForegroundWindow()
@@ -888,6 +891,9 @@ class HelpMeWritePopup(QWidget):
         if key in (Qt.Key_Return, Qt.Key_Enter):
             if event.modifiers() & Qt.ControlModifier:
                 self._on_ctrl_enter()
+                return
+            if self.state == "compose":
+                self._start_generate()
                 return
             if self.state == "result":
                 focused = self.focusWidget()
