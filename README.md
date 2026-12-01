@@ -27,7 +27,7 @@ ollama pull qwen2.5-coder:14b
 ## Usage & Shortcuts
 
 1. Highlight text in **any** Windows app (or place your cursor anywhere).
-2. Press **`Alt + Shift + G`** to open **Help me write** near your cursor.
+2. Press **`Ctrl + Alt + Space`** to open **Help me write** near your cursor.
 3. Choose a tone:
    - **Polish** — fixes grammar, clarity, and natural flow while preserving meaning and formatting
    - **Elaborate** — expands with helpful detail while keeping your structure
@@ -46,7 +46,7 @@ ollama pull qwen2.5-coder:14b
 MODEL=ollama_chat/qwen2.5-coder:14b
 OLLAMA_API_BASE=http://127.0.0.1:11434
 KEEP_ALIVE=0
-HOTKEY=alt+shift+g
+HOTKEY=ctrl+alt+space
 ```
 
 - **Switch to `gemma3:4b` (or any Ollama model) anytime:** Update Ollama, run `ollama pull gemma3:4b`, and change `MODEL=ollama_chat/gemma3:4b` in `.env`.
